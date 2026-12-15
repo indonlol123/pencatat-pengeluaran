@@ -35,3 +35,7 @@ Data tersimpan di `pengeluaran.json` di folder yang sama.
 ## Lisensi
 
 MIT
+
+## Versi Android
+
+Pencatat Pengeluaran juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pencatat-pengeluaran/releases/latest), lalu pasang berkas `pencatat-pengeluaran-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
